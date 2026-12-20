@@ -90,7 +90,7 @@ MASCOT = f"""
 
 st.markdown(f"""
 <div class="hero">{MASCOT}
-  <div><h1>Geng Belanja Mall</h1>
+  <div><h1>Segmentasi Pelanggan Mall</h1>
   <p>Ngintip kebiasaan 200 pelanggan mall dan ngelompokin mereka jadi geng-geng kecil. Proyek akhir DMV, Fahrima Novania Renata.</p></div>
 </div>""", unsafe_allow_html=True)
 
