@@ -19,7 +19,7 @@ try:
 except Exception:
     KPrototypes = None
 
-st.set_page_config(page_title="Geng Belanja Mall", page_icon="🍓", layout="wide")
+st.set_page_config(page_title="Segmentasi Pelanggan Mall", page_icon="🍓", layout="wide")
 
 INK, PINK, MINT, LAV, BUTTER = "#5B3A4A", "#FF7AA2", "#6FCFB0", "#A98BEA", "#FFC15E"
 PAL = [PINK, MINT, LAV, BUTTER, "#6BB8EA", "#FF9F7A", "#9BD66B", "#F48FD0"]
