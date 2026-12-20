@@ -79,13 +79,25 @@ h1, h2, h3, h4 { font-family: 'Fredoka', sans-serif !important; font-weight: 600
 
 MASCOT = f"""
 <svg width="96" height="96" viewBox="0 0 96 96" aria-hidden="true">
-  <ellipse cx="30" cy="20" rx="11" ry="15" fill="#FFD6E3" stroke="{INK}" stroke-width="3" transform="rotate(-18 30 20)"/>
-  <ellipse cx="66" cy="20" rx="11" ry="15" fill="#FFD6E3" stroke="{INK}" stroke-width="3" transform="rotate(18 66 20)"/>
-  <ellipse cx="48" cy="58" rx="38" ry="33" fill="#fff" stroke="{INK}" stroke-width="3"/>
-  <circle cx="34" cy="56" r="3.6" fill="{INK}"/><circle cx="62" cy="56" r="3.6" fill="{INK}"/>
-  <ellipse cx="25" cy="66" rx="6" ry="4" fill="#FF9DB9"/><ellipse cx="71" cy="66" rx="6" ry="4" fill="#FF9DB9"/>
-  <path d="M43 65 Q48 71 53 65" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>
-  <path d="M40 30 L48 36 L56 30 L56 42 L48 36 L40 42 Z" fill="{PINK}" stroke="{INK}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M4 14 H13 L16 30" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 66 V71 M72 66 V71" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="34" cy="79" r="8" fill="{BUTTER}" stroke="{INK}" stroke-width="3"/>
+  <circle cx="72" cy="79" r="8" fill="{BUTTER}" stroke="{INK}" stroke-width="3"/>
+  <circle cx="34" cy="79" r="2.5" fill="{INK}"/><circle cx="72" cy="79" r="2.5" fill="{INK}"/>
+
+  <circle cx="33" cy="18" r="10" fill="{PINK}" stroke="{INK}" stroke-width="3"/>
+  <path d="M28 9 Q33 4 38 9 Q33 12 28 9 Z" fill="{MINT}" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="55" y="6" width="22" height="19" rx="3" fill="{LAV}" stroke="{INK}" stroke-width="3"/>
+  <path d="M66 6 V25" stroke="{INK}" stroke-width="2.5"/>
+  <ellipse cx="61" cy="4.5" rx="4.5" ry="3" fill="{PINK}" stroke="{INK}" stroke-width="2"/>
+  <ellipse cx="71" cy="4.5" rx="4.5" ry="3" fill="{PINK}" stroke="{INK}" stroke-width="2"/>
+
+  <path d="M16 31 H88 L78 66 H26 Z" fill="#fff" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="12" y="22" width="80" height="9" rx="4.5" fill="{PINK}" stroke="{INK}" stroke-width="3"/>
+
+  <circle cx="40" cy="44" r="3.6" fill="{INK}"/><circle cx="64" cy="44" r="3.6" fill="{INK}"/>
+  <ellipse cx="31" cy="53" rx="6" ry="4" fill="#FF9DB9"/><ellipse cx="73" cy="53" rx="6" ry="4" fill="#FF9DB9"/>
+  <path d="M47 51 Q52 57 57 51" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>
 </svg>"""
 
 st.markdown(f"""
